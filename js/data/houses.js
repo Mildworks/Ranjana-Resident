@@ -1,7 +1,4 @@
-/* ==========================================================================
-   RANJANA RESIDENT — house collection data (fictional demonstration data)
-   Loaded as a classic script so the site also works from the file system.
-   ========================================================================== */
+
 (function (root) {
   'use strict';
 

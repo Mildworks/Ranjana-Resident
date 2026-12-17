@@ -1,9 +1,3 @@
-/* ==========================================================================
-   RANJANA RESIDENT — mortgage calculator interface ("Plan your home financing")
-   Wires every [data-calculator] container to RR.amortization.
-   Works in two modes: "compact" (home preview) and "full" (financing page,
-   residence detail). All figures update live as inputs change.
-   ========================================================================== */
 (function (root) {
   'use strict';
 
@@ -20,10 +14,6 @@
       .join('');
   }
 
-  /**
-   * Full calculator markup (controls + result panel).
-   * The caller places the two parts wherever the layout needs them.
-   */
   function template(options) {
     var opts = options || {};
     var id = 'calc-' + (opts.key || ++uid);

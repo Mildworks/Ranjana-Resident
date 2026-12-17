@@ -1,12 +1,3 @@
-/* ==========================================================================
-   RANJANA RESIDENT — homepage hero film
-   Plays the local misty-ridge film as an ambient, silent background layer.
-   - autoplay / muted / loop / playsinline
-   - respects prefers-reduced-motion (still poster, film not started)
-   - pauses while off-screen or when the tab is hidden
-   - falls back to the poster image if playback is unsupported or fails
-   No playback controls: the film is purely atmospheric.
-   ========================================================================== */
 (function (root) {
   'use strict';
 

@@ -1,12 +1,3 @@
-/* ==========================================================================
-   RANJANA RESIDENT — illustrative annuity calculator (pure functions)
-   UMD wrapper: browser global (RR.amortization) and Node require().
-   Formula: M = P × r × (1 + r)^n / ((1 + r)^n − 1), where
-     P = loan principal after down payment
-     r = monthly interest rate (annual rate / 12 / 100)
-     n = number of monthly instalments (years × 12, max 180)
-   At 0% interest: M = P / n
-   ========================================================================== */
 (function (root, factory) {
   'use strict';
   if (typeof module === 'object' && module.exports) {

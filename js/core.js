@@ -253,3 +253,37 @@
     RR.initCommon();
   }
 })(window);
+
+/* Tempel kode ini di bagian paling bawah js/core.js */
+(function addHomeLink() {
+  var desktop = document.querySelector('.nav__links');
+  var mobile = document.querySelector('.nav-panel__links');
+
+  // Navbar desktop
+  if (desktop && !desktop.querySelector('[data-nav-link="home"]')) {
+    var link = document.createElement('a');
+    link.className = 'nav__link';
+    link.href = 'index.html';
+    link.setAttribute('data-nav-link', 'home');
+    link.textContent = 'Home';
+    desktop.insertBefore(link, desktop.firstChild);
+  }
+
+  // Menu mobile
+  if (mobile && !mobile.querySelector('[data-nav-link="home"]')) {
+    var item = document.createElement('a');
+    item.className = 'nav-panel__link';
+    item.href = 'index.html';
+    item.setAttribute('data-nav-link', 'home');
+    item.innerHTML = 'Home <span>01</span>';
+    mobile.insertBefore(item, mobile.firstChild);
+
+    // Urutkan ulang nomor dan jeda animasi
+    var items = mobile.querySelectorAll('.nav-panel__link');
+    items.forEach(function (el, i) {
+      var num = el.querySelector('span');
+      if (num) num.textContent = String(i + 1).padStart(2, '0');
+      el.style.animationDelay = (0.04 * (i + 1)).toFixed(2) + 's';
+    });
+  }
+})();

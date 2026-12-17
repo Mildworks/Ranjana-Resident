@@ -1,7 +1,4 @@
-/* ==========================================================================
-   RANJANA RESIDENT — unit availability (fictional demonstration data)
-   Status values: available | reserved | sold
-   ========================================================================== */
+
 (function (root) {
   'use strict';
 

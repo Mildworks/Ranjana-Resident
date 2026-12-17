@@ -1,9 +1,3 @@
-/* ==========================================================================
-   RANJANA RESIDENT — reservation request (mailto draft only)
-   Validates the form, builds an email draft to the fictional reservation
-   address and tells the visitor to press Send in their own email app.
-   Nothing is transmitted, stored or confirmed by this website.
-   ========================================================================== */
 (function (root) {
   'use strict';
 

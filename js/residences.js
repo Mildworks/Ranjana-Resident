@@ -1,8 +1,3 @@
-/* ==========================================================================
-   RANJANA RESIDENT — residence detail page
-   Reads ?type=<slug>, renders the collection, floor plans, units and a
-   pre-selected financing calculator. Falls back to The Grove.
-   ========================================================================== */
 (function (root) {
   'use strict';
 
