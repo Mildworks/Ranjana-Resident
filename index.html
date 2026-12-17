@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ranjana Resident — Find your quiet | Puncak mountain residences</title>
+  <meta name="description" content="Ranjana Resident is a fictional luxury mountain residence concept in Citeko, Cisarua, Puncak. Explore three house collections, illustrative unit availability and a mortgage calculator.">
+  <meta name="theme-color" content="#14231D">
+  <link rel="canonical" href="https://ranjana-resident.example/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ranjana Resident">
+  <meta property="og:title" content="Ranjana Resident — Find your quiet.">
+  <meta property="og:description" content="A different perspective on living, surrounded by the stillness of Puncak. A fictional luxury mountain residence concept.">
+  <meta property="og:image" content="assets/og-card.jpg">
+  <meta property="og:locale" content="en_ID">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <noscript>
+    <style>
+      .hero__video { display: none !important; }
+    </style>
+  </noscript>
+</head>
+<body data-page="home">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation -->
+  <header class="nav nav--over" data-nav>
+    <div class="nav__inner">
+      <a class="brand" href="index.html" aria-label="Ranjana Resident — home">
+        <span class="brand__name">Ranjana</span>
+        <span class="brand__sub">Resident</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a class="nav__link" href="residences.html" data-nav-link="residences">Residences</a>
+        <a class="nav__link" href="availability.html" data-nav-link="availability">Availability</a>
+        <a class="nav__link" href="about.html" data-nav-link="about">Our Story</a>
+        <a class="nav__link" href="about.html#location" data-nav-link="location">Location</a>
+      </nav>
+      <div class="nav__end">
+        <a class="btn btn--nav nav__cta" href="reservation.html" data-nav-link="reservation">
+          <span class="nav__cta-long">Reserve a Visit</span>
+          <span class="nav__cta-short">Reserve</span>
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Open menu" data-nav-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-panel" id="nav-panel" hidden data-nav-panel>
+    <nav class="nav-panel__links" aria-label="Mobile">
+      <a class="nav-panel__link" href="residences.html" data-nav-link="residences" style="animation-delay:.04s">Residences <span>01</span></a>
+      <a class="nav-panel__link" href="availability.html" data-nav-link="availability" style="animation-delay:.08s">Availability <span>02</span></a>
+      <a class="nav-panel__link" href="financing.html" data-nav-link="financing" style="animation-delay:.12s">Financing <span>03</span></a>
+      <a class="nav-panel__link" href="about.html" data-nav-link="about" style="animation-delay:.16s">Our Story <span>04</span></a>
+      <a class="nav-panel__link" href="about.html#location" data-nav-link="location" style="animation-delay:.2s">Location <span>05</span></a>
+      <a class="nav-panel__link" href="contact.html" data-nav-link="contact" style="animation-delay:.24s">Contact <span>06</span></a>
+    </nav>
+    <div class="nav-panel__foot">
+      <a class="btn btn--light btn--block" href="reservation.html" data-nav-link="reservation">Reserve a Visit</a>
+      <a href="mailto:reservations@ranjana-resident.example">reservations@ranjana-resident.example</a>
+      <p>Citeko, Cisarua, Puncak · West Java. Concept location. Fictional demonstration project — not a property offer.</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media" data-hero-media>
+        <img
+          class="hero__poster"
+          src="assets/images/hero-forest-1800.jpg"
+          srcset="assets/images/hero-forest-900.jpg 900w, assets/images/hero-forest-1800.jpg 1800w"
+          sizes="100vw"
+          width="1800" height="1200"
+          alt="Mist drifting through a forested mountain ridge, with a timber house on the crest."
+          fetchpriority="high">
+        <video
+          class="hero__video"
+          data-hero-video
+          width="1280" height="720"
+          autoplay muted loop playsinline
+          preload="auto"
+          disablepictureinpicture
+          poster="assets/images/hero-forest-1800.jpg"
+          aria-hidden="true"
+          tabindex="-1">
+          <source src="assets/Video/hero-forest-1800-video.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero__scrim" aria-hidden="true"></div>
+
+      <div class="hero__body">
+        <div class="shell shell--wide">
+          <div class="hero__layout">
+            <div class="hero__copy">
+              <p class="hero__location">Citeko · Cisarua · Puncak, West Java</p>
+              <h1 class="hero__title" id="hero-title"><span>Find</span><span><em>your quiet.</em></span></h1>
+              <p class="hero__support">A different perspective on living, surrounded by the stillness of Puncak.</p>
+              <div class="hero__actions">
+                <a class="btn btn--light btn--lg" href="residences.html">
+                  Explore Residences
+                  <svg class="btn__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10.5M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a class="btn btn--secondary btn--lg" href="#setting">
+                  Discover the Setting
+                  <svg class="btn__arrow btn__arrow--down" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 2.5v10.5M3.5 9 8 13.5 12.5 9" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+
+            <aside class="hero__rail" aria-label="About the film">
+              <p class="hero__rail-label"> Morning light, pine ridge</p>
+              <p class="hero__rail-note" data-hero-note>Illustrative film of the Puncak highlands. Silent, continuous loop.</p>
+              <p class="hero__rail-meta"><span>Puncak · West Java</span></p>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand statement -->
+    <section class="section section--statement" aria-labelledby="statement-title">
+      <p class="section-note" aria-hidden="true">Fig. 01 — Site &amp; atmosphere</p>
+      <div class="shell">
+        <div class="statement">
+          <h2 class="statement__title" id="statement-title" data-reveal>Room to breathe. Space to belong.</h2>
+          <div class="statement__body" data-reveal data-reveal-delay="120">
+            <p class="lede">Ranjana Resident is a residential concept imagined for the highlands of Citeko, Cisarua. Three house collections, one shared conviction: a home in the mountains should feel quieter than the life it leaves behind.</p>
+            <div class="statement__aside">
+              <p class="prose">The idea is deliberately small. It began with a Puncak morning — cool air, low cloud moving through the trees, warm light behind glass — and grew into three homes drawn to belong to exactly that weather.</p>
+              <a class="link-quiet" href="about.html">
+                Read the concept
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10.5M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architectural editorial feature -->
+    <section class="feature" aria-labelledby="feature-title">
+      <div class="feature__bg">
+        <img
+          src="assets/images/forest-pavilion-1800.jpg"
+          srcset="assets/images/forest-pavilion-900.jpg 900w, assets/images/forest-pavilion-1800.jpg 1800w"
+          sizes="100vw"
+          width="1800" height="1350"
+          alt="A dark timber-and-glass living pavilion glowing amber inside a forest clearing."
+          loading="lazy">
+      </div>
+      <div class="feature__scrim" aria-hidden="true"></div>
+      <div class="shell feature__body">
+        <div data-reveal>
+          <p class="eyebrow eyebrow--on-dark">The architecture</p>
+          <h2 class="feature__title" id="feature-title">Warm light against cool air.</h2>
+          <p class="feature__meta"><span>Stone</span><span>Oiled timber</span><span>Glass</span><span>Low, warm light</span></p>
+        </div>
+        <div class="feature__aside" data-reveal data-reveal-delay="140">
+          <p class="lede on-dark measure-sm">Every collection is drawn around the same idea: open the house to the cool highland air, then answer it with warmth from within.</p>
+          <a class="btn btn--on-dark" href="about.html#architecture">
+            Our approach
+            <svg class="btn__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10.5M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collections -->
+    <section class="section section--collections" id="collections" aria-labelledby="collections-title">
+      <p class="section-note" aria-hidden="true">Plate 01 — The collections</p>
+      <div class="shell">
+        <div class="collections-head">
+          <div class="stack-sm" data-reveal>
+            <p class="eyebrow"><span class="eyebrow__index">01</span> The collections</p>
+            <h2 class="section-title" id="collections-title">Three houses.<br>One quiet idea.</h2>
+          </div>
+          <p class="lede measure-sm" data-reveal data-reveal-delay="100">From a compact single-storey home to the most expansive residence in the collection — each is a variation on the same brief, at a different scale.</p>
+        </div>
+
+        <div class="collection-grid">
+          <a class="collection collection--grove" href="residence-detail.html?type=the-grove" data-reveal>
+            <div class="collection__media media media--grade">
+              <span class="collection__index">01</span>
+              <img class="is-zoom"
+                src="assets/images/grove-exterior-900.jpg"
+                srcset="assets/images/grove-exterior-900.jpg 900w, assets/images/grove-exterior-1800.jpg 1800w"
+                sizes="(max-width: 760px) 100vw, 33vw"
+                width="900" height="1125"
+                alt="Single-storey residence with a timber screen, white masonry and a path through a planted garden."
+                loading="lazy">
+            </div>
+            <div class="collection__body">
+              <div class="collection__top">
+                <h3 class="collection__name">The Grove</h3>
+                <span class="collection__category">Standard</span>
+              </div>
+              <p class="collection__spec">90 m² land · 60 m² building · 2 bedrooms · 1 bathroom</p>
+              <p class="collection__price">Rp 1.250.000.000</p>
+              <span class="collection__link">Explore residence
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10.5M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="collection collection--mist" href="residence-detail.html?type=the-mist" data-reveal data-reveal-delay="120">
+            <div class="collection__media media media--grade">
+              <span class="collection__index">02</span>
+              <img class="is-zoom"
+                src="assets/images/mist-exterior-900.jpg"
+                srcset="assets/images/mist-exterior-900.jpg 900w, assets/images/mist-exterior-1800.jpg 1800w"
+                sizes="(max-width: 760px) 100vw, 33vw"
+                width="900" height="1200"
+                alt="Two-storey residence in white stone and oiled timber, with full-height glazing and warm interior light."
+                loading="lazy">
+            </div>
+            <div class="collection__body">
+              <div class="collection__top">
+                <h3 class="collection__name">The Mist</h3>
+                <span class="collection__category">Medium</span>
+              </div>
+              <p class="collection__spec">120 m² land · 90 m² building · 3 bedrooms · 2 bathrooms</p>
+              <p class="collection__price">Rp 1.750.000.000</p>
+              <span class="collection__link">Explore residence
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10.5M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <a class="collection collection--summit" href="residence-detail.html?type=the-summit" data-reveal data-reveal-delay="240">
+            <div class="collection__media media media--grade">
+              <span class="collection__index">03</span>
+              <img class="is-zoom"
+                src="assets/images/summit-exterior-900.jpg"
+                srcset="assets/images/summit-exterior-900.jpg 900w, assets/images/summit-exterior-1800.jpg 1800w"
+                sizes="(max-width: 760px) 100vw, 33vw"
+                width="900" height="1125"
+                alt="Expansive two-storey residence with tall stone columns, dark timber cladding and a double-height glass entry."
+                loading="lazy">
+            </div>
+            <div class="collection__body">
+              <div class="collection__top">
+                <h3 class="collection__name">The Summit</h3>
+                <span class="collection__category">Luxury</span>
+              </div>
+              <p class="collection__spec">180 m² land · 140 m² building · 4 bedrooms · 3 bathrooms</p>
+              <p class="collection__price">Rp 2.450.000.000</p>
+              <span class="collection__link">Explore residence
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10.5M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+          </a>
+        </div>
+
+        <p class="caption mt-10">All three collections are fictional concept homes. Exterior and interior photography is reference imagery, not completed Ranjana buildings.</p>
+      </div>
+    </section>
+
+    <!-- Setting -->
+    <section class="setting" id="setting" aria-labelledby="setting-title">
+      <div class="setting__bg">
+        <img
+          src="assets/images/setting-tea-hills-1800.jpg"
+          srcset="assets/images/setting-tea-hills-900.jpg 900w, assets/images/setting-tea-hills-1800.jpg 1800w"
+          sizes="100vw"
+          width="1800" height="1350"
+          alt="Rolling tea gardens in West Java with morning mist settled between the hills."
+          loading="lazy">
+      </div>
+      <div class="setting__scrim" aria-hidden="true"></div>
+
+      <div class="shell setting__grid">
+        <div class="setting__copy" data-reveal>
+          <p class="eyebrow eyebrow--on-dark"><span class="eyebrow__index">02</span> The setting</p>
+          <h2 class="section-title" id="setting-title">Morning arrives slowly here.</h2>
+          <p class="lede on-dark">The concept is set in Citeko, Cisarua — a highland corner of Puncak, West Java, where tea gardens give way to pine and the cloud sits low in the valley. These houses are imagined for exactly this weather.</p>
+          <div class="setting__stats">
+            <div>
+              <p class="setting__stat-value">Citeko</p>
+              <p class="setting__stat-label">Cisarua, Bogor</p>
+            </div>
+            <div>
+              <p class="setting__stat-value">Puncak</p>
+              <p class="setting__stat-label">West Java highlands</p>
+            </div>
+            <div>
+              <p class="setting__stat-value">Concept</p>
+              <p class="setting__stat-label">Not a site address</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="setting__media" data-reveal data-reveal-delay="140">
+          <div class="w-full md:max-w-[26rem] md:ml-auto">
+            <div class="media media--grade aspect-[3/4]">
+              <img
+                src="assets/images/setting-tea-vertical-900.jpg"
+                srcset="assets/images/setting-tea-vertical-900.jpg 675w, assets/images/setting-tea-vertical-1800.jpg 1350w"
+                sizes="(max-width: 980px) 90vw, 26rem"
+                width="675" height="900"
+                alt="A narrow path climbing through fog-covered tea terraces planted with pines."
+                loading="lazy">
+            </div>
+            <p class="media__caption caption--on-dark"><span>Tea gardens, West Java highlands</span><span>Landscape reference</span></p>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Materials -->
+    <section class="section section--warm section--materials" aria-labelledby="materials-title">
+      <p class="section-note" aria-hidden="true">Plate 02 — Material study</p>
+      <div class="shell">
+        <div class="collections-head">
+          <div class="stack-sm" data-reveal>
+            <p class="eyebrow"><span class="eyebrow__index">03</span> Materials</p>
+            <h2 class="section-title" id="materials-title">Chosen to weather well.</h2>
+          </div>
+          <p class="lede measure-sm" data-reveal data-reveal-delay="100">Three materials recur across every collection. Left close to their natural state, they grow quieter and more settled with time.</p>
+        </div>
+
+        <div class="materials">
+          <article class="material" data-reveal>
+            <div class="media media--grade">
+              <img
+                src="assets/images/material-stone-timber-900.jpg"
+                srcset="assets/images/material-stone-timber-900.jpg 900w, assets/images/material-stone-timber-1800.jpg 1800w"
+                sizes="(max-width: 760px) 45vw, 30vw"
+                width="900" height="1125"
+                alt="Close view of a rough stone pier meeting a warm timber ceiling."
+                loading="lazy">
+            </div>
+            <div class="stack-sm">
+              <h3 class="material__title">Stone, left rough</h3>
+              <p class="material__text">Honed for floors, split-face for walls. Cool to the touch, and never the same twice.</p>
+            </div>
+          </article>
+
+          <article class="material" data-reveal data-reveal-delay="120">
+            <div class="media media--grade">
+              <img
+                src="assets/images/material-timber-light-900.jpg"
+                srcset="assets/images/material-timber-light-900.jpg 900w, assets/images/material-timber-light-1800.jpg 1800w"
+                sizes="(max-width: 760px) 45vw, 30vw"
+                width="900" height="1600"
+                alt="Low afternoon light falling across oiled timber wall panels."
+                loading="lazy">
+            </div>
+            <div class="stack-sm">
+              <h3 class="material__title">Timber, oiled not lacquered</h3>
+              <p class="material__text">Ceilings, screens and joinery in oiled hardwood that darkens gently with the years.</p>
+            </div>
+          </article>
+
+          <article class="material" data-reveal data-reveal-delay="240">
+            <div class="media media--grade">
+              <img
+                src="assets/images/material-fins-glass-900.jpg"
+                srcset="assets/images/material-fins-glass-900.jpg 900w, assets/images/material-fins-glass-1800.jpg 1800w"
+                sizes="(max-width: 760px) 45vw, 30vw"
+                width="900" height="1350"
+                alt="Fine-framed glass reflecting a pale brick wall and a corner of blue sky."
+                loading="lazy">
+            </div>
+            <div class="stack-sm">
+              <h3 class="material__title">Glass, kept simple</h3>
+              <p class="material__text">Full-height, slim-framed and opened often. It is there to bring the weather indoors.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Financing preview -->
+    <section class="section section--tight" aria-labelledby="financing-title">
+      <div class="shell">
+        <div class="financing-band" data-calculator="compact" data-reveal>
+          <div class="financing-band__inner">
+            <div class="stack">
+              <p class="eyebrow eyebrow--on-dark"><span class="eyebrow__index">04</span> Financing</p>
+              <h2 class="section-title section-title--sm" id="financing-title">Plan your home financing.</h2>
+              <p class="lede on-dark">An illustrative estimate, not a bank offer. Move the down payment and tenor to see how the monthly figure responds.</p>
+              <a class="link-quiet" href="financing.html">
+                Open the full calculator
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10.5M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+
+            <div class="calc-compact">
+              <div class="field">
+                <label class="field__label field__label--on-dark" for="home-house">Residence</label>
+                <select class="select select--on-dark" id="home-house" data-calc-house>
+                  <option value="grove">The Grove — Rp 1.250.000.000</option>
+                  <option value="mist" selected>The Mist — Rp 1.750.000.000</option>
+                  <option value="summit">The Summit — Rp 2.450.000.000</option>
+                </select>
+              </div>
+              <div class="field">
+                <div class="calc-slider-head">
+                  <label class="field__label field__label--on-dark" for="home-dp">Down payment</label>
+                  <span class="calc-slider-value" data-calc-dp-value>20%</span>
+                </div>
+                <input class="range range--on-dark" type="range" id="home-dp" min="0" max="60" step="5" value="20" data-calc-dp>
+              </div>
+              <div class="field">
+                <div class="calc-slider-head">
+                  <label class="field__label field__label--on-dark" for="home-tenor">Tenor</label>
+                  <span class="calc-slider-value" data-calc-tenor-value>15 years</span>
+                </div>
+                <input class="range range--on-dark" type="range" id="home-tenor" min="1" max="15" step="1" value="15" data-calc-tenor>
+              </div>
+              <div class="calc-compact__result">
+                <p class="calc-result__eyebrow">Estimated monthly instalment</p>
+                <p class="financing-teaser__figure"><span data-calc-monthly>Rp 13.379.129</span><small>/ month</small></p>
+                <p class="calc-note">Illustrative 8% p.a. fixed assumption · maximum tenor 15 years. Not a bank offer and not a guarantee of approval.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing -->
+    <section class="section section--top section--closing" aria-labelledby="closing-title">
+      <p class="section-note" aria-hidden="true">05 — Reservations</p>
+      <div class="shell">
+        <div class="closing">
+          <div class="closing__line" aria-hidden="true"></div>
+          <p class="eyebrow eyebrow--plain" data-reveal><span class="eyebrow__index">05</span> Reservations</p>
+          <h2 class="closing__title" id="closing-title" data-reveal data-reveal-delay="100">Come and see where the day begins.</h2>
+          <p class="lede" data-reveal data-reveal-delay="160">Choose a collection or an available unit, and we will prepare an email draft for you to review and send in your own email app.</p>
+          <div class="flex flex-wrap items-center justify-center gap-6" data-reveal data-reveal-delay="220">
+            <a class="btn btn--primary btn--lg" href="reservation.html">
+              Request a reservation
+              <svg class="btn__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10.5M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="link-quiet" href="availability.html">Check unit availability</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="shell shell--wide">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" aria-label="Ranjana Resident — home">
+            <span class="brand__name">Ranjana</span>
+            <span class="brand__sub">Resident</span>
+          </a>
+          <p class="footer__statement">A fictional residential concept in the highlands of Citeko, Cisarua — three house collections, one quiet idea.</p>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Collections</p>
+          <a class="footer__link" href="residence-detail.html?type=the-grove">The Grove — Standard</a>
+          <a class="footer__link" href="residence-detail.html?type=the-mist">The Mist — Medium</a>
+          <a class="footer__link" href="residence-detail.html?type=the-summit">The Summit — Luxury</a>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Explore</p>
+          <a class="footer__link" href="availability.html">Unit availability</a>
+          <a class="footer__link" href="financing.html">Financing calculator</a>
+          <a class="footer__link" href="reservation.html">Request a reservation</a>
+          <a class="footer__link" href="contact.html">Contact</a>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">About</p>
+          <a class="footer__link" href="about.html">The concept</a>
+          <a class="footer__link" href="about.html#location">Location</a>
+          <a class="footer__link" href="about.html#architecture">Architecture</a>
+          <a class="footer__link" href="assets/IMAGE-CREDITS.md">Image credits</a>
+        </div>
+      </div>
+      <p class="footer__disclaimer">Ranjana Resident is a fictional project created for design and portfolio demonstration. Names, prices, house types, unit availability, specifications and contact details are concept data, not a property offer. Photography is licensed reference imagery and does not depict completed Ranjana buildings. The reservations email address uses a reserved .example domain and cannot receive mail.</p>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Ranjana Resident — fictional demonstration project.</p>
+        <div class="footer__legal">
+          <a href="about.html#disclaimer">Disclaimer</a>
+         
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data/houses.js" defer></script>
+  <script src="js/data/units.js" defer></script>
+  <script src="js/core.js" defer></script>
+  <script src="js/hero-video.js" defer></script>
+  <script src="js/lib/amortization.js" defer></script>
+  <script src="js/mortgage.js" defer></script>
+</body>
+</html>

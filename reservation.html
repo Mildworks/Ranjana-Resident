@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reserve a Visit — Reservation request | Ranjana Resident</title>
+  <meta name="description" content="Prepare a fictional Ranjana Resident reservation request. Choose a collection and an Available unit, validate your details in the browser, and open a prefilled email draft to review and send yourself.">
+  <meta name="theme-color" content="#14231D">
+  <link rel="canonical" href="https://ranjana-resident.example/reservation.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ranjana Resident">
+  <meta property="og:title" content="Reserve a Visit | Ranjana Resident">
+  <meta property="og:description" content="Choose a collection or an Available unit and prepare an email draft. Nothing is reserved or confirmed by this website.">
+  <meta property="og:image" content="assets/og-card.jpg">
+  <meta property="og:url" content="https://ranjana-resident.example/reservation.html">
+  <meta property="og:locale" content="en_ID">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="reservation">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation -->
+  <header class="nav nav--solid" data-nav>
+    <div class="nav__inner">
+      <a class="brand" href="index.html" aria-label="Ranjana Resident — home">
+        <span class="brand__name">Ranjana</span>
+        <span class="brand__sub">Resident</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a class="nav__link" href="residences.html" data-nav-link="residences">Residences</a>
+        <a class="nav__link" href="availability.html" data-nav-link="availability">Availability</a>
+        <a class="nav__link" href="about.html" data-nav-link="about">Our Story</a>
+        <a class="nav__link" href="about.html#location" data-nav-link="location">Location</a>
+      </nav>
+      <div class="nav__end">
+        <a class="btn btn--nav nav__cta" href="reservation.html" data-nav-link="reservation">
+          <span class="nav__cta-long">Reserve a Visit</span>
+          <span class="nav__cta-short">Reserve</span>
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Open menu" data-nav-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-panel" id="nav-panel" hidden data-nav-panel>
+    <nav class="nav-panel__links" aria-label="Mobile">
+      <a class="nav-panel__link" href="residences.html" data-nav-link="residences" style="animation-delay:.04s">Residences <span>01</span></a>
+      <a class="nav-panel__link" href="availability.html" data-nav-link="availability" style="animation-delay:.08s">Availability <span>02</span></a>
+      <a class="nav-panel__link" href="financing.html" data-nav-link="financing" style="animation-delay:.12s">Financing <span>03</span></a>
+      <a class="nav-panel__link" href="about.html" data-nav-link="about" style="animation-delay:.16s">Our Story <span>04</span></a>
+      <a class="nav-panel__link" href="about.html#location" data-nav-link="location" style="animation-delay:.2s">Location <span>05</span></a>
+      <a class="nav-panel__link" href="contact.html" data-nav-link="contact" style="animation-delay:.24s">Contact <span>06</span></a>
+    </nav>
+    <div class="nav-panel__foot">
+      <a class="btn btn--light btn--block" href="reservation.html" data-nav-link="reservation">Reserve a Visit</a>
+      <a href="mailto:reservations@ranjana-resident.example">reservations@ranjana-resident.example</a>
+      <p>Citeko, Cisarua, Puncak · West Java. Concept location. Fictional demonstration project — not a property offer.</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- Page hero -->
+    <section class="page-hero page-hero--short" aria-labelledby="page-title">
+      <div class="page-hero__bg">
+        <img
+          src="assets/images/mist-exterior-1800.jpg"
+          srcset="assets/images/mist-exterior-900.jpg 900w, assets/images/mist-exterior-1800.jpg 1800w"
+          sizes="100vw"
+          width="1800" height="2400"
+          alt="Two-storey residence in white stone and oiled timber, with full-height glazing and warm interior light."
+          fetchpriority="high">
+      </div>
+      <div class="page-hero__scrim" aria-hidden="true"></div>
+      <div class="shell shell--wide page-hero__body">
+        <nav class="page-head__crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Reservation</span></nav>
+        <div class="page-hero__grid">
+          <div class="stack">
+            <p class="eyebrow eyebrow--on-dark"><span class="eyebrow__index">05</span> Reservations</p>
+            <h1 class="page-hero__title" id="page-title">Reserve a <em>visit.</em></h1>
+          </div>
+          <div class="page-hero__aside">
+            <p class="lede on-dark">Choose a collection and, if you like, an Available unit. We will prepare an email draft for you to review and send in your own email app.</p>
+            <p class="caption caption--on-dark">Request only — nothing is sent, held or confirmed by this website.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation form -->
+    <section class="section" aria-labelledby="form-title">
+      <p class="section-note" aria-hidden="true">Plate 06 — Reservation request</p>
+      <div class="shell">
+        <div class="collections-head">
+          <div class="stack-sm" data-reveal>
+            <p class="eyebrow"><span class="eyebrow__index">01</span> Request a reservation</p>
+            <h2 class="section-title" id="form-title">Tell us which quiet you have in mind.</h2>
+          </div>
+          <p class="lede measure-sm" data-reveal data-reveal-delay="100">Only Available units can be selected. Reserved and Sold units never appear as a request option.</p>
+        </div>
+
+        <div class="form-layout">
+          <div class="form-card" data-reveal>
+            <form class="form" data-reservation-form novalidate>
+              <p class="form__legend">01 — Your details</p>
+
+              <div class="form__grid">
+                <div class="field">
+                  <label class="field__label" for="res-name">Full name</label>
+                  <input class="input" type="text" id="res-name" name="name" autocomplete="name" placeholder="Your full name" required minlength="2" aria-describedby="res-name-error">
+                  <p class="field__error" id="res-name-error" role="alert"></p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="res-whatsapp">WhatsApp number</label>
+                  <input class="input" type="tel" id="res-whatsapp" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="+62 812 3456 7890" required aria-describedby="res-whatsapp-hint res-whatsapp-error">
+                  <p class="field__hint" id="res-whatsapp-hint">Include your country code, e.g. +62 812 3456 7890.</p>
+                  <p class="field__error" id="res-whatsapp-error" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="form__grid">
+                <div class="field">
+                  <label class="field__label" for="res-email">Email address</label>
+                  <input class="input" type="email" id="res-email" name="email" autocomplete="email" placeholder="name@example.com" required aria-describedby="res-email-error">
+                  <p class="field__error" id="res-email-error" role="alert"></p>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="res-type">Residence type</label>
+                  <select class="select" id="res-type" name="residence" required aria-describedby="res-type-error">
+                    <option value="grove">The Grove — Standard</option>
+                    <option value="mist" selected>The Mist — Medium</option>
+                    <option value="summit">The Summit — Luxury</option>
+                  </select>
+                  <p class="field__error" id="res-type-error" role="alert"></p>
+                </div>
+              </div>
+
+              <p class="form__legend">02 — Preferred unit</p>
+
+              <div class="field">
+                <label class="field__label" for="res-unit">Preferred unit</label>
+                <select class="select" id="res-unit" name="unit" aria-describedby="res-unit-hint res-unit-error">
+                  <option value="">No preference — advise me</option>
+                </select>
+                <p class="field__hint" id="res-unit-hint">Only Available units are listed. Leave this as “No preference” and we can suggest an Available unit.</p>
+                <p class="field__error" id="res-unit-error" role="alert"></p>
+              </div>
+
+              <div class="notice" data-res-notice hidden role="status" aria-live="polite">
+                <span>Unit availability notice.</span>
+              </div>
+
+              <div class="field">
+                <label class="field__label" for="res-message">Message (optional)</label>
+                <textarea class="textarea" id="res-message" name="message" rows="5" maxlength="800" placeholder="Anything you would like us to know before replying." aria-describedby="res-message-hint res-message-error"></textarea>
+                <p class="field__hint" id="res-message-hint">Optional. Up to 800 characters. Do not include sensitive personal or financial information in an email draft.</p>
+                <p class="field__error" id="res-message-error" role="alert"></p>
+              </div>
+
+              <div class="field">
+                <label class="checkbox-row" for="res-consent">
+                  <input class="checkbox" type="checkbox" id="res-consent" name="consent" required aria-describedby="res-consent-error">
+                  <span class="checkbox-label">I understand that this website does not send or reserve anything. It opens an email draft to reservations@ranjana-resident.example for me to review and send in my own email app, nothing is booked until Ranjana Resident replies, and the placeholder .example address cannot receive real mail.</span>
+                </label>
+                <p class="field__error" id="res-consent-error" role="alert"></p>
+              </div>
+
+              <div class="form__foot">
+                <div class="flex flex-wrap items-center gap-5">
+                  <button class="btn btn--primary btn--lg" type="submit">
+                    Prepare email draft
+                    <svg class="btn__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10.5M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </button>
+                  <a class="link-quiet" href="availability.html">Review unit availability</a>
+                </div>
+                <p class="form__fineprint">This form validates your answers in the browser, opens a mailto draft addressed to reservations@ranjana-resident.example with the subject and body filled in, and shows the exact content so you can review it. You must press Send in your own email app. Nothing is sent, stored or confirmed by this website, and this request does not create a binding booking. The email address is a placeholder on the reserved .example domain and cannot receive real mail.</p>
+              </div>
+            </form>
+
+            <section class="draft-panel" data-res-draft hidden aria-labelledby="res-draft-title">
+              <div class="draft-panel__head">
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.4"/><path d="m8.2 12.2 2.5 2.6 5-5.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <div class="stack-sm">
+                  <h2 class="draft-panel__title" id="res-draft-title" data-draft-heading tabindex="-1">Your email draft is ready to review</h2>
+                  <p class="caption">Check the details below. Press Send in your own email app to complete the request. Nothing has been sent yet by this website, and no unit is reserved or confirmed.</p>
+                </div>
+              </div>
+              <div class="draft-panel__actions">
+                <a class="btn btn--primary btn--sm" data-draft-open href="mailto:reservations@ranjana-resident.example">Open email draft</a>
+                <button class="btn btn--outline btn--sm" type="button" data-draft-copy>Copy draft text</button>
+              </div>
+              <pre class="draft-panel__preview" data-draft-preview tabindex="0" aria-label="Reservation email draft preview"></pre>
+              <p class="form__fineprint">If your email app did not open, <a href="mailto:reservations@ranjana-resident.example" data-draft-reopen class="underline underline-offset-2">try opening the draft again</a> or copy the text above. Draft addressed to reservations@ranjana-resident.example — a reserved .example placeholder that cannot receive mail. This is a fictional demonstration project.</p>
+            </section>
+          </div>
+
+          <aside class="summary-card" data-res-summary aria-live="polite" aria-label="Your selection summary">
+            <div class="summary-card__body">
+              <p class="eyebrow">Your selection</p>
+              <h2 class="summary-card__title">The Mist</h2>
+              <p class="summary-card__cat">Loading your selection…</p>
+              <p class="caption">Fictional price and availability for demonstration only. Nothing is reserved by this form.</p>
+            </div>
+          </aside>
+        </div>
+
+        <p class="disclaimer mt-10">Ranjana Resident is a fictional demonstration project. Reservation requests are prepared as email drafts only; this site has no backend, database or payment system, and no unit is held or booked. Statuses are static concept data. See the <a href="about.html#disclaimer" class="underline underline-offset-2">full disclaimer</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="shell shell--wide">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" aria-label="Ranjana Resident — home">
+            <span class="brand__name">Ranjana</span>
+            <span class="brand__sub">Resident</span>
+          </a>
+          <p class="footer__statement">A fictional residential concept in the highlands of Citeko, Cisarua — three house collections, one quiet idea.</p>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Collections</p>
+          <a class="footer__link" href="residence-detail.html?type=the-grove">The Grove — Standard</a>
+          <a class="footer__link" href="residence-detail.html?type=the-mist">The Mist — Medium</a>
+          <a class="footer__link" href="residence-detail.html?type=the-summit">The Summit — Luxury</a>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Explore</p>
+          <a class="footer__link" href="availability.html">Unit availability</a>
+          <a class="footer__link" href="financing.html">Financing calculator</a>
+          <a class="footer__link" href="reservation.html">Request a reservation</a>
+          <a class="footer__link" href="contact.html">Contact</a>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">About</p>
+          <a class="footer__link" href="about.html">The concept</a>
+          <a class="footer__link" href="about.html#location">Location</a>
+          <a class="footer__link" href="about.html#architecture">Architecture</a>
+          <a class="footer__link" href="assets/IMAGE-CREDITS.md">Image credits</a>
+        </div>
+      </div>
+      <p class="footer__disclaimer">Ranjana Resident is a fictional project created for design and portfolio demonstration. Names, prices, house types, unit availability, specifications and contact details are concept data, not a property offer. Photography is licensed reference imagery and does not depict completed Ranjana buildings. The reservations email address uses a reserved .example domain and cannot receive mail.</p>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Ranjana Resident — fictional demonstration project.</p>
+        <div class="footer__legal">
+          <a href="about.html#disclaimer">Disclaimer</a>
+          <span>Citeko · Cisarua · Puncak, West Java</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data/houses.js" defer></script>
+  <script src="js/data/units.js" defer></script>
+  <script src="js/core.js" defer></script>
+  <script src="js/reservation.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ranjana Resident">
+  <rect width="64" height="64" rx="10" fill="#14231D"/>
+  <path d="M21 46V18h11.6c5.9 0 9.6 3.3 9.6 8.4 0 3.8-2 6.6-5.5 7.8L44.2 46h-6.3l-5.5-11.2h-5.2V46H21zm6.2-15.7h5.1c2.9 0 4.6-1.5 4.6-3.9s-1.7-3.9-4.6-3.9h-5.1v7.8z" fill="#F5F4EF"/>
+  <circle cx="48" cy="16.5" r="3" fill="#D99A55"/>
+</svg>

@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@source "../*.html";
+@source "../js/**/*.js";
+
+@theme {
+  --color-pine: #14231d;
+  --color-forest: #263b30;
+  --color-moss: #526557;
+  --color-mist: #dce4df;
+  --color-fog: #aebbb5;
+  --color-ivory: #f5f4ef;
+  --color-charcoal: #202520;
+  --color-amber-light: #d99a55;
+
+  --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --breakpoint-xs: 26rem;
+}

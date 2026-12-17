@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unit Availability — Check units by residence | Ranjana Resident</title>
+  <meta name="description" content="Check fictional unit availability for The Grove, The Mist and The Summit at Ranjana Resident. View unit codes, statuses and request an Available unit.">
+  <meta name="theme-color" content="#14231D">
+  <link rel="canonical" href="https://ranjana-resident.example/availability.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ranjana Resident">
+  <meta property="og:title" content="Unit Availability | Ranjana Resident">
+  <meta property="og:description" content="Eight concept units across three collections. Only Available units can begin a reservation request.">
+  <meta property="og:image" content="assets/og-card.jpg">
+  <meta property="og:url" content="https://ranjana-resident.example/availability.html">
+  <meta property="og:locale" content="en_ID">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="availability">
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Navigation -->
+  <header class="nav nav--solid" data-nav>
+    <div class="nav__inner">
+      <a class="brand" href="index.html" aria-label="Ranjana Resident — home">
+        <span class="brand__name">Ranjana</span>
+        <span class="brand__sub">Resident</span>
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a class="nav__link" href="residences.html" data-nav-link="residences">Residences</a>
+        <a class="nav__link" href="availability.html" data-nav-link="availability">Availability</a>
+        <a class="nav__link" href="about.html" data-nav-link="about">Our Story</a>
+        <a class="nav__link" href="about.html#location" data-nav-link="location">Location</a>
+      </nav>
+      <div class="nav__end">
+        <a class="btn btn--nav nav__cta" href="reservation.html" data-nav-link="reservation">
+          <span class="nav__cta-long">Reserve a Visit</span>
+          <span class="nav__cta-short">Reserve</span>
+        </a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Open menu" data-nav-toggle>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-panel" id="nav-panel" hidden data-nav-panel>
+    <nav class="nav-panel__links" aria-label="Mobile">
+      <a class="nav-panel__link" href="residences.html" data-nav-link="residences" style="animation-delay:.04s">Residences <span>01</span></a>
+      <a class="nav-panel__link" href="availability.html" data-nav-link="availability" style="animation-delay:.08s">Availability <span>02</span></a>
+      <a class="nav-panel__link" href="financing.html" data-nav-link="financing" style="animation-delay:.12s">Financing <span>03</span></a>
+      <a class="nav-panel__link" href="about.html" data-nav-link="about" style="animation-delay:.16s">Our Story <span>04</span></a>
+      <a class="nav-panel__link" href="about.html#location" data-nav-link="location" style="animation-delay:.2s">Location <span>05</span></a>
+      <a class="nav-panel__link" href="contact.html" data-nav-link="contact" style="animation-delay:.24s">Contact <span>06</span></a>
+    </nav>
+    <div class="nav-panel__foot">
+      <a class="btn btn--light btn--block" href="reservation.html" data-nav-link="reservation">Reserve a Visit</a>
+      <a href="mailto:reservations@ranjana-resident.example">reservations@ranjana-resident.example</a>
+      <p>Citeko, Cisarua, Puncak · West Java. Concept location. Fictional demonstration project — not a property offer.</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- Page hero -->
+    <section class="page-hero page-hero--short" aria-labelledby="page-title">
+      <div class="page-hero__bg">
+        <img
+          src="assets/images/blue-hour-cabin-1800.jpg"
+          srcset="assets/images/blue-hour-cabin-900.jpg 900w, assets/images/blue-hour-cabin-1800.jpg 1800w"
+          sizes="100vw"
+          width="1800" height="2700"
+          alt="An illuminated timber house with a balcony surrounded by tall forest trees at night."
+          fetchpriority="high">
+      </div>
+      <div class="page-hero__scrim" aria-hidden="true"></div>
+      <div class="shell shell--wide page-hero__body">
+        <nav class="page-head__crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Availability</span></nav>
+        <div class="page-hero__grid">
+          <div class="stack">
+            <p class="eyebrow eyebrow--on-dark"><span class="eyebrow__index">02</span> Check units</p>
+            <h1 class="page-hero__title" id="page-title">Check unit <em>availability.</em></h1>
+          </div>
+          <div class="page-hero__aside">
+            <p class="lede on-dark">Eight concept units across three collections. Filter by residence type, see each status, and request an Available unit.</p>
+            <p class="caption caption--on-dark">Fictional static data — not updated in real time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Availability list -->
+    <section class="section" aria-labelledby="list-title">
+      <p class="section-note" aria-hidden="true">Plate 02 — Unit register</p>
+      <div class="shell">
+        <div class="availability-summary" aria-label="Unit status summary">
+          <div>
+            <p class="availability-summary__value num">8</p>
+            <p class="availability-summary__label">Total concept units</p>
+          </div>
+          <div>
+            <p class="availability-summary__value num">4</p>
+            <p class="availability-summary__label">Available</p>
+          </div>
+          <div>
+            <p class="availability-summary__value num">2</p>
+            <p class="availability-summary__label">Reserved</p>
+          </div>
+          <div>
+            <p class="availability-summary__value num">2</p>
+            <p class="availability-summary__label">Sold</p>
+          </div>
+        </div>
+
+        <div class="collections-head">
+          <div class="stack-sm" data-reveal>
+            <p class="eyebrow"><span class="eyebrow__index">01</span> Unit list</p>
+            <h2 class="section-title" id="list-title">Eight units. Three collections.</h2>
+          </div>
+          <p class="lede measure-sm" data-reveal data-reveal-delay="100">Statuses are static demonstration data. Only an Available unit can begin a reservation request.</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="filter-group" role="group" aria-label="Filter units by residence type">
+            <button class="filter-chip" type="button" data-unit-filter="all" aria-pressed="true">All units</button>
+            <button class="filter-chip" type="button" data-unit-filter="grove" aria-pressed="false">The Grove</button>
+            <button class="filter-chip" type="button" data-unit-filter="mist" aria-pressed="false">The Mist</button>
+            <button class="filter-chip" type="button" data-unit-filter="summit" aria-pressed="false">The Summit</button>
+          </div>
+          <div class="flex items-center gap-4">
+            <span class="caption num" data-unit-count>8 units</span>
+            <button class="btn btn--outline btn--sm" type="button" data-unit-reset>Reset filter</button>
+          </div>
+        </div>
+        <p class="sr-only" aria-live="polite" data-unit-live>8 units shown, 4 available to request.</p>
+
+        <div class="unit-table" data-unit-list>
+          <p class="caption">Loading unit availability…</p>
+        </div>
+
+        <noscript>
+          <div class="notice mt-6">
+            <span>JavaScript is needed to filter the unit list and show current statuses. Static summary: A-01, B-01, B-02 and C-01 are Available. A-02 and B-03 are Reserved. A-03 and C-02 are Sold.</span>
+          </div>
+        </noscript>
+
+        <div class="unit-note mt-8">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7.5" stroke="currentColor" stroke-width="1.3"/><path d="M10 6.2v4.6M10 13.6v.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          <span>Availability is fictional and static for this demonstration project. Sold and Reserved units cannot be selected for reservation. Only Available units link to a reservation request; nothing is held or confirmed by this website.</span>
+        </div>
+
+        <p class="disclaimer mt-8">Unit codes, blocks, statuses and prices are dummy concept data, not a property offer. No real-time inventory exists. See the <a href="reservation.html" class="underline underline-offset-2">reservation form</a> to prepare an email request, or read the <a href="residences.html" class="underline underline-offset-2">residence collections</a>.</p>
+      </div>
+    </section>
+
+    <!-- Closing CTA -->
+    <section class="section section--tight section--warm" aria-labelledby="availability-cta-title">
+      <div class="shell">
+        <div class="detail-cta">
+          <div class="stack-sm">
+            <p class="eyebrow">Next step</p>
+            <h2 class="section-title section-title--sm" id="availability-cta-title">Have a unit in mind?</h2>
+            <p class="lede">We will pre-select it on the reservation form and prepare an email draft for you to review and send in your own email app.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-5">
+            <a class="btn btn--primary btn--lg" href="reservation.html">
+              Reserve a visit
+              <svg class="btn__arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2.5 8h10.5M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="link-quiet" href="financing.html">Plan your financing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="shell shell--wide">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" aria-label="Ranjana Resident — home">
+            <span class="brand__name">Ranjana</span>
+            <span class="brand__sub">Resident</span>
+          </a>
+          <p class="footer__statement">A fictional residential concept in the highlands of Citeko, Cisarua — three house collections, one quiet idea.</p>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Collections</p>
+          <a class="footer__link" href="residence-detail.html?type=the-grove">The Grove — Standard</a>
+          <a class="footer__link" href="residence-detail.html?type=the-mist">The Mist — Medium</a>
+          <a class="footer__link" href="residence-detail.html?type=the-summit">The Summit — Luxury</a>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">Explore</p>
+          <a class="footer__link" href="availability.html">Unit availability</a>
+          <a class="footer__link" href="financing.html">Financing calculator</a>
+          <a class="footer__link" href="reservation.html">Request a reservation</a>
+          <a class="footer__link" href="contact.html">Contact</a>
+        </div>
+        <div class="footer__col">
+          <p class="footer__col-title">About</p>
+          <a class="footer__link" href="about.html">The concept</a>
+          <a class="footer__link" href="about.html#location">Location</a>
+          <a class="footer__link" href="about.html#architecture">Architecture</a>
+          <a class="footer__link" href="assets/IMAGE-CREDITS.md">Image credits</a>
+        </div>
+      </div>
+      <p class="footer__disclaimer">Ranjana Resident is a fictional project created for design and portfolio demonstration. Names, prices, house types, unit availability, specifications and contact details are concept data, not a property offer. Photography is licensed reference imagery and does not depict completed Ranjana buildings. The reservations email address uses a reserved .example domain and cannot receive mail.</p>
+      <div class="footer__bottom">
+        <p>© <span data-year>2026</span> Ranjana Resident — fictional demonstration project.</p>
+        <div class="footer__legal">
+          <a href="about.html#disclaimer">Disclaimer</a>
+          <span>Citeko · Cisarua · Puncak, West Java</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data/houses.js" defer></script>
+  <script src="js/data/units.js" defer></script>
+  <script src="js/core.js" defer></script>
+  <script src="js/availability.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

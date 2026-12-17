@@ -1,0 +1,17 @@
+{
+  "name": "ranjana-resident",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ranjana Resident — a fictional luxury mountain residence concept, built as a static frontend.",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "build:css": "tailwindcss -i ./css/tailwind.src.css -o ./css/tailwind.css --minify",
+    "watch:css": "tailwindcss -i ./css/tailwind.src.css -o ./css/tailwind.css --watch",
+    "test": "node --test tests/mortgage.test.js",
+    "audit": "node scripts/audit.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}

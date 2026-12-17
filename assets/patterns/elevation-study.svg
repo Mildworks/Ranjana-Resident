@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" fill="none" role="img" aria-hidden="true">
+  <g stroke="#263b30" stroke-opacity="0.08" stroke-width="1" stroke-linecap="square">
+    <!-- ground & levels -->
+    <path d="M20 560H980"/>
+    <path d="M20 552H980" stroke-dasharray="1 8" stroke-opacity="0.6"/>
+    <path d="M20 604H980" stroke-dasharray="1 7" stroke-opacity="0.45"/>
+
+    <!-- main pavilion -->
+    <path d="M180 560V300l330-120 330 120v260"/>
+    <path d="M148 314 510 174l362 140"/>
+    <path d="M180 300h660"/>
+
+    <!-- structural bays -->
+    <path d="M300 560V226M430 560V198M560 560V226M690 560V262"/>
+    <path d="M180 380h660" stroke-dasharray="1 9" stroke-opacity="0.55"/>
+
+    <!-- glazing & interior line -->
+    <path d="M300 380v180M365 380v180M430 380v180M495 380v180M560 380v180M625 380v180M690 380v180"/>
+    <path d="M212 462h596" stroke-dasharray="2 10" stroke-opacity="0.5"/>
+
+    <!-- terrace & steps -->
+    <path d="M120 560v-34h760v34"/>
+    <path d="M150 604v-44h700v44"/>
+    <path d="M240 604v-44M300 604v-44M760 604v-44M820 604v-44" stroke-dasharray="1 8" stroke-opacity="0.45"/>
+
+    <!-- dimension line -->
+    <path d="M180 626h660M180 618v16M840 618v16" stroke-opacity="0.5"/>
+    <path d="M188 622h8M824 622h8" stroke-opacity="0.4"/>
+
+    <!-- trees, drawn in elevation -->
+    <path d="M72 560V462M50 500l22-38 22 38M56 528l16-30 16 30"/>
+    <path d="M910 560V440M884 486l26-46 26 46M890 518l20-36 20 36"/>
+
+    <!-- datum circles -->
+    <circle cx="510" cy="174" r="3"/>
+    <circle cx="180" cy="560" r="2.4"/>
+    <circle cx="840" cy="560" r="2.4"/>
+  </g>
+</svg>
